@@ -1,4 +1,4 @@
-const CACHE_NAME = 'easy-kanji-n5-v12';
+const CACHE_NAME = 'easy-kanji-n5-v14';
 const ASSETS = [
   './',
   './index.html',
