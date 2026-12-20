@@ -1,9 +1,10 @@
-const CACHE_NAME = 'easy-kanji-n5-v11';
+const CACHE_NAME = 'easy-kanji-n5-v12';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './icon.svg',
+  './icon.png',
   './Z10-Cartoon-Bold.ttf'
 ];
 
